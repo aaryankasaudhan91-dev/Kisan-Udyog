@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="Krishi Udyog: WhatsApp crop helper that spots disease and warns before rain." width="100%" />
+</p>
+
 # Krishi Udyog
 
 A WhatsApp assistant, in development, that aims to help smallholder farmers in India identify crop diseases and avoid spraying before rain.
